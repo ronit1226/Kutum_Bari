@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Kutum Bari | Authentic Bengali Restaurant</title>
+    <meta name="description"
+        content="Kutum Bari serves authentic Bengali cuisine with traditional taste and modern dining experience.">
+    <meta name="keywords" content="Bengali restaurant, Kolkata food, fish curry, Kutum Bari">
+    <meta name="author" content="Kutum Bari">
+
+    <!-- Preload Images (Performance Boost 🔥) -->
+    <link rel="preload" as="image" href="images/dish1.png">
+    <link rel="preload" as="image" href="images/dish2.png">
+    <link rel="preload" as="image" href="images/dish3.png">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/navbar-logo.png" alt="Kutum Bari Logo">
+            <span class="bn">কুটুম বাড়ি</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#"><span class="icon">🏠</span><span class="text">Home</span></a></li>
+            <li><a href="#menu"><span class="icon">🍛</span><span class="text">Menu</span></a></li>
+            <li><a href="#gallery"><span class="icon">🖼️</span><span class="text">Gallery</span></a></li>
+            <li><a href="#reviews"><span class="icon">⭐</span><span class="text">Reviews</span></a></li>
+            <li><a href="#location"><span class="icon">📍</span><span class="text">Location</span></a></li>
+            <li><a href="#contact"><span class="icon">📞</span><span class="text">Contact</span></a></li>
+        </ul>
+
+        <div class="nav-right">
+            <button class="book-btn">Book Table</button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="menu-toggle">&#9776;</div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+
+        <!-- 🎥 VIDEO BACKGROUND -->
+        <video autoplay muted loop playsinline preload="auto" class="hero-video">
+            <source src="videos/hero.mp4" type="video/mp4">
+        </video>
+
+        <!-- 🌑 OVERLAY -->
+        <div class="hero-overlay"></div>
+
+        <!-- CONTENT -->
+        <div class="hero-content">
+
+            <!-- LEFT -->
+            <div class="hero-left">
+                <h1 class="bn">কুটুম বাড়ি</h1>
+                <p class="bn-tagline">Authentic Bengali Kitchen</p>
+
+                <div class="hero-badge">⭐ 4.7 Rated | Authentic Bengali</div>
+
+                <h2 class="main-heading">
+                    Experience the Soul of
+                    <span class="gradient-text">Bengali Cuisine</span>
+                </h2>
+
+                <p class="sub-text">
+                    From <span class="bn-food">শর্শে ইলিশ</span> to
+                    <span class="bn-food">কষা মাংস</span> 🍛 — tradition served with elegance
+                </p>
+
+                <a href="#menu" class="hero-btn">Explore Menu</a>
+            </div>
+
+            <!-- RIGHT -->
+            <div class="hero-right">
+                <div class="glass-card">
+                    <div class="scene">
+
+                        <img src="images/dish1.png" loading="lazy" class="dish main" alt="Dish 1">
+                        <img src="images/dish2.png" loading="lazy" class="dish left" alt="Dish 2">
+                        <img src="images/dish3.png" loading="lazy" class="dish right" alt="Dish 3">
+
+                        <div class="review-box">
+                            <p class="review-text">"Amazing Bengali food 🔥"</p>
+                            <h4 class="review-name">Rahul Sharma</h4>
+                            <span class="review-stars">⭐⭐⭐⭐⭐</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div> <!-- hero-content -->
+
+    </section>
+
+    <!-- menu section  -->
+    <section id="menu" class="menu">
+
+        <h2 class="menu-title">🍛 Our Menu</h2>
+
+        <!-- FILTER BUTTONS -->
+        <div class="menu-filters">
+            <button data-filter="all" class="active">All</button>
+            <button data-filter="biryani">Biryani</button>
+            <button data-filter="rice">Rice</button>
+            <button data-filter="main">Main Course</button>
+            <button data-filter="rolls">Rolls</button>
+        </div>
+
+        <!-- MENU GRID -->
+        <div class="menu-container"></div>
+
+    </section>
+
+
+    <!-- reviews section -->
+
+    <section id="reviews" class="reviews">
+        <canvas id="particles"></canvas>
+
+        <h2 class="reviews-title">⭐ Customer Reviews</h2>
+
+        <!-- TOP SUMMARY -->
+        <div class="reviews-summary">
+
+            <div class="rating-score">
+                <h1>4.7</h1>
+                <p>⭐⭐⭐⭐⭐</p>
+                <span>78 reviews</span>
+            </div>
+
+            <div class="rating-bars">
+                <div><span>5</span>
+                    <div class="bar">
+                        <div style="width: 85%"></div>
+                    </div>
+                </div>
+                <div><span>4</span>
+                    <div class="bar">
+                        <div style="width: 10%"></div>
+                    </div>
+                </div>
+                <div><span>3</span>
+                    <div class="bar">
+                        <div style="width: 3%"></div>
+                    </div>
+                </div>
+                <div><span>2</span>
+                    <div class="bar">
+                        <div style="width: 1%"></div>
+                    </div>
+                </div>
+                <div><span>1</span>
+                    <div class="bar">
+                        <div style="width: 1%"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SLIDER -->
+        <div class="reviews-slider">
+
+            <button class="nav-btn prev">❮</button>
+
+            <div class="reviews-track"></div>
+
+            <button class="nav-btn next">❯</button>
+
+        </div>
+        </div>
+
+    </section>
+
+ <!-- loctaion section -->
+    <section class="location-contact" id="location"> 
+
+        <!-- 🎥 VIDEO BG -->
+        <div class="bg-video">
+            <video autoplay muted loop playsinline preload="auto">
+                <source src="videos/location.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- 🌑 OVERLAY -->
+        <div class="overlay"></div>
+
+        <!-- 🔥 TITLE -->
+        <h2 class="section-title">Visit & Contact Us</h2>
+
+        <div class="lc-container">
+
+            <!-- 📍 LEFT SIDE -->
+            <div class="lc-info glass-card">
+
+                <h3>KUTUM BARI</h3>
+                <p class="tagline">Authentic Taste, Premium Experience 🍽️</p>
+
+                <div class="info-item">
+                    <span>📍</span>
+                    <p>Lakshmanpur, West Bengal 711114</p>
+                </div>
+
+                <div class="info-item">
+                    <span>📞</span>
+                    <p>+91 98765 43210</p>
+                </div>
+
+                <div class="info-item">
+                    <span>✉️</span>
+                    <p>contact@kutumbari.com</p>
+                </div>
+
+                <div class="info-item">
+                    <span>⏰</span>
+                    <p>Mon - Sun : 11 AM - 11 PM</p>
+                </div>
+
+                <a href="https://maps.app.goo.gl/43BCW3sL4MnrTvvWA" target="_blank" class="map-btn">
+                    Get Directions →
+                </a>
+
+            </div>
+
+            <!-- 🗺️ RIGHT SIDE -->
+            <div class="lc-map glass-card">
+                <iframe src="https://www.google.com/maps?q=22.6351459,88.4157972&z=15&output=embed" loading="lazy">
+                </iframe>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= JS ================= -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
